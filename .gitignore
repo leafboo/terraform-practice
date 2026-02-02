@@ -2,3 +2,5 @@ local
 terraform-training
 *.tfstate*
 .terraform*
+terraform.tfvars
+schema.json

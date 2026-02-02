@@ -1,6 +1,5 @@
 # This file is the main entry point
 #
-# LET'S TRY SETTING UP MULTIPLE DOCKER CONTAINERS IN THIS TERRAFORM CONFIG FILE 
 #
 #
 #
